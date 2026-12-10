@@ -1,0 +1,402 @@
+file_name,line_no,description,description_hi,hsn,qty,rate,amount
+inv_0001.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,141,595.47,83961.27
+inv_0001.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,126,1483.92,186973.92
+inv_0001.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,113,1982.26,223995.38
+inv_0001.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,21,406.28,8531.88
+inv_0001.pdf,5,Organic manure 50kg,जैविक खाद,3101,26,709.13,18437.38
+inv_0001.pdf,6,Drip irrigation kit,ड्रिप सिंचाई किट,8424,126,6586.35,829880.10
+inv_0002.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,135,1280.08,172810.80
+inv_0002.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,108,120.27,12989.16
+inv_0002.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,123,386.50,47539.50
+inv_0002.pdf,4,Organic manure 50kg,जैविक खाद,3101,7,736.31,5154.17
+inv_0002.pdf,5,Sprayer pump 16L,स्प्रेयर पंप,8424,34,2355.20,80076.80
+inv_0002.pdf,6,Glazed pottery vase,पॉटरी फूलदान,6913,134,602.67,80757.78
+inv_0003.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,118,6819.15,804659.70
+inv_0003.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,126,440.67,55524.42
+inv_0004.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,38,531.80,20208.40
+inv_0004.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,4,1211.16,4844.64
+inv_0004.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,116,471.13,54651.08
+inv_0004.pdf,4,Organic manure 50kg,जैविक खाद,3101,22,743.79,16363.38
+inv_0005.pdf,1,Organic manure 50kg,जैविक खाद,3101,28,696.10,19490.80
+inv_0005.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,19,1194.27,22691.13
+inv_0005.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,89,401.89,35768.21
+inv_0006.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,49,383.13,18773.37
+inv_0006.pdf,2,Organic manure 50kg,जैविक खाद,3101,6,639.89,3839.34
+inv_0007.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,25,2374.38,59359.50
+inv_0007.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,60,100.47,6028.20
+inv_0008.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,48,6523.65,313135.20
+inv_0008.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,28,385.77,10801.56
+inv_0008.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,71,472.16,33523.36
+inv_0008.pdf,4,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,17,110.60,1880.20
+inv_0008.pdf,5,Tarpaulin 12x15 ft,तिरपाल,6306,81,1239.82,100425.42
+inv_0009.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,129,485.03,62568.87
+inv_0009.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,65,114.07,7414.55
+inv_0010.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,62,6768.62,419654.44
+inv_0010.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,57,1493.81,85147.17
+inv_0010.pdf,3,Organic manure 50kg,जैविक खाद,3101,47,729.27,34275.69
+inv_0010.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,139,485.36,67465.04
+inv_0010.pdf,5,Sprayer pump 16L,स्प्रेयर पंप,8424,102,2401.00,244902.00
+inv_0011.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,88,509.85,44866.80
+inv_0011.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,96,113.01,10848.96
+inv_0011.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,118,547.90,64652.20
+inv_0011.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,122,2406.08,293541.76
+inv_0011.pdf,5,Drip irrigation kit,ड्रिप सिंचाई किट,8424,149,5897.86,878781.14
+inv_0012.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,100,5938.02,593802.00
+inv_0012.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,67,2027.72,135857.24
+inv_0012.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,49,345.99,16953.51
+inv_0012.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,75,431.75,32381.25
+inv_0012.pdf,5,Glazed pottery vase,पॉटरी फूलदान,6913,74,516.87,38248.38
+inv_0012.pdf,6,Tarpaulin 12x15 ft,तिरपाल,6306,100,1251.12,125112.00
+inv_0013.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,28,511.61,14325.08
+inv_0013.pdf,2,Organic manure 50kg,जैविक खाद,3101,19,694.34,13192.46
+inv_0014.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,57,130.94,7463.58
+inv_0014.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,90,6735.30,606177.00
+inv_0014.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,90,525.37,47283.30
+inv_0014.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,98,420.38,41197.24
+inv_0014.pdf,5,Organic manure 50kg,जैविक खाद,3101,114,772.49,88063.86
+inv_0015.pdf,1,Organic manure 50kg,जैविक खाद,3101,103,768.48,79153.44
+inv_0015.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,3,1283.56,3850.68
+inv_0015.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,65,5557.37,361229.05
+inv_0015.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,149,479.92,71508.08
+inv_0015.pdf,5,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,107,423.45,45309.15
+inv_0016.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,107,2286.63,244669.41
+inv_0016.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,144,342.64,49340.16
+inv_0016.pdf,3,Tarpaulin 12x15 ft,तिरपाल,6306,8,1285.14,10281.12
+inv_0017.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,17,411.09,6988.53
+inv_0017.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,131,124.44,16301.64
+inv_0017.pdf,3,Organic manure 50kg,जैविक खाद,3101,77,823.90,63440.30
+inv_0018.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,101,6311.32,637443.32
+inv_0018.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,139,1949.44,270972.16
+inv_0018.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,142,488.26,69332.92
+inv_0018.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,40,1474.70,58988.00
+inv_0018.pdf,5,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,34,128.52,4369.68
+inv_0019.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,38,574.80,21842.40
+inv_0019.pdf,2,Organic manure 50kg,जैविक खाद,3101,11,713.70,7850.70
+inv_0019.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,15,404.06,6060.90
+inv_0019.pdf,4,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,66,111.94,7388.04
+inv_0019.pdf,5,Tarpaulin 12x15 ft,तिरपाल,6306,8,1240.82,9926.56
+inv_0019.pdf,6,Sprayer pump 16L,स्प्रेयर पंप,8424,49,2388.06,117014.94
+inv_0020.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,91,574.80,52306.80
+inv_0020.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,41,104.38,4279.58
+inv_0020.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,53,401.30,21268.90
+inv_0021.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,89,466.36,41506.04
+inv_0021.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,135,129.36,17463.60
+inv_0021.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,26,6837.97,177787.22
+inv_0021.pdf,4,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,76,331.55,25197.80
+inv_0021.pdf,5,Organic manure 50kg,जैविक खाद,3101,11,627.17,6898.87
+inv_0021.pdf,6,Glazed pottery vase,पॉटरी फूलदान,6913,116,550.43,63849.88
+inv_0022.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,62,1385.83,85921.46
+inv_0022.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,81,448.80,36352.80
+inv_0022.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,126,499.37,62920.62
+inv_0022.pdf,4,Organic manure 50kg,जैविक खाद,3101,48,706.72,33922.56
+inv_0023.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,44,533.08,23455.52
+inv_0023.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,29,2344.62,67993.98
+inv_0023.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,107,6064.22,648871.54
+inv_0023.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,2,1274.15,2548.30
+inv_0023.pdf,5,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,14,357.59,5006.26
+inv_0023.pdf,6,Hybrid mustard seed 1kg,सरसों बीज,1207,44,463.41,20390.04
+inv_0024.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,19,1539.64,29253.16
+inv_0024.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,140,5626.74,787743.60
+inv_0025.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,120,103.57,12428.40
+inv_0025.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,89,5451.84,485213.76
+inv_0025.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,34,526.37,17896.58
+inv_0025.pdf,4,Glazed pottery vase,पॉटरी फूलदान,6913,146,598.75,87417.50
+inv_0026.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,88,7037.96,619340.48
+inv_0026.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,45,1468.78,66095.10
+inv_0026.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,25,424.49,10612.25
+inv_0026.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,121,2311.57,279699.97
+inv_0026.pdf,5,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,41,397.39,16292.99
+inv_0026.pdf,6,Organic manure 50kg,जैविक खाद,3101,129,813.47,104937.63
+inv_0027.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,106,1367.37,144941.22
+inv_0027.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,81,503.89,40815.09
+inv_0027.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,27,6460.77,174440.79
+inv_0027.pdf,4,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,8,107.54,860.32
+inv_0027.pdf,5,Organic manure 50kg,जैविक खाद,3101,76,765.92,58209.92
+inv_0028.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,33,6146.55,202836.15
+inv_0028.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,97,122.83,11914.51
+inv_0028.pdf,3,Organic manure 50kg,जैविक खाद,3101,16,744.16,11906.56
+inv_0028.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,10,2343.26,23432.60
+inv_0029.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,56,487.32,27289.92
+inv_0029.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,101,1368.77,138245.77
+inv_0030.pdf,1,Organic manure 50kg,जैविक खाद,3101,142,797.73,113277.66
+inv_0030.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,88,121.34,10677.92
+inv_0031.pdf,1,Organic manure 50kg,जैविक खाद,3101,37,742.14,27459.18
+inv_0031.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,79,1279.86,101108.94
+inv_0031.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,112,418.02,46818.24
+inv_0031.pdf,4,Drip irrigation kit,ड्रिप सिंचाई किट,8424,58,5996.68,347807.44
+inv_0031.pdf,5,Glazed pottery vase,पॉटरी फूलदान,6913,20,525.50,10510.00
+inv_0031.pdf,6,Hybrid mustard seed 1kg,सरसों बीज,1207,22,470.75,10356.50
+inv_0032.pdf,1,Organic manure 50kg,जैविक खाद,3101,87,762.59,66345.33
+inv_0032.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,32,2253.85,72123.20
+inv_0033.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,140,2339.13,327478.20
+inv_0033.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,30,1491.63,44748.90
+inv_0034.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,36,115.90,4172.40
+inv_0034.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,144,412.23,59361.12
+inv_0035.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,8,6974.78,55798.24
+inv_0035.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,50,534.54,26727.00
+inv_0035.pdf,3,Tarpaulin 12x15 ft,तिरपाल,6306,20,1321.80,26436.00
+inv_0035.pdf,4,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,20,130.65,2613.00
+inv_0035.pdf,5,Hybrid mustard seed 1kg,सरसों बीज,1207,3,441.65,1324.95
+inv_0036.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,122,399.91,48789.02
+inv_0036.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,35,559.96,19598.60
+inv_0036.pdf,3,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,74,128.56,9513.44
+inv_0036.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,137,1193.38,163493.06
+inv_0036.pdf,5,Drip irrigation kit,ड्रिप सिंचाई किट,8424,143,5959.65,852229.95
+inv_0037.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,82,338.08,27722.56
+inv_0037.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,128,1578.18,202007.04
+inv_0037.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,106,6593.15,698873.90
+inv_0037.pdf,4,Glazed pottery vase,पॉटरी फूलदान,6913,139,579.84,80597.76
+inv_0037.pdf,5,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,57,101.81,5803.17
+inv_0037.pdf,6,Hybrid mustard seed 1kg,सरसों बीज,1207,148,489.96,72514.08
+inv_0038.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,68,104.47,7103.96
+inv_0038.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,109,353.30,38509.70
+inv_0038.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,54,429.40,23187.60
+inv_0038.pdf,4,Drip irrigation kit,ड्रिप सिंचाई किट,8424,55,6175.30,339641.50
+inv_0038.pdf,5,Tarpaulin 12x15 ft,तिरपाल,6306,3,1223.20,3669.60
+inv_0039.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,141,403.26,56859.66
+inv_0039.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,50,1479.23,73961.50
+inv_0039.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,48,471.83,22647.84
+inv_0039.pdf,4,Drip irrigation kit,ड्रिप सिंचाई किट,8424,46,5726.15,263402.90
+inv_0040.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,68,6464.03,439554.04
+inv_0040.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,70,461.19,32283.30
+inv_0040.pdf,3,Tarpaulin 12x15 ft,तिरपाल,6306,73,1549.90,113142.70
+inv_0040.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,145,2427.44,351978.80
+inv_0040.pdf,5,Hybrid mustard seed 1kg,सरसों बीज,1207,124,429.42,53248.08
+inv_0040.pdf,6,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,133,413.95,55055.35
+inv_0041.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,14,491.20,6876.80
+inv_0041.pdf,2,Organic manure 50kg,जैविक खाद,3101,40,718.43,28737.20
+inv_0042.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,2,400.00,800.00
+inv_0042.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,1,1566.21,1566.21
+inv_0042.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,80,5624.99,449999.20
+inv_0043.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,131,5439.14,712527.34
+inv_0043.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,49,490.86,24052.14
+inv_0043.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,16,2369.13,37906.08
+inv_0044.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,24,1230.19,29524.56
+inv_0044.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,31,532.74,16514.94
+inv_0044.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,42,6017.61,252739.62
+inv_0044.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,58,2352.76,136460.08
+inv_0045.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,134,472.14,63266.76
+inv_0045.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,143,379.19,54224.17
+inv_0045.pdf,3,Organic manure 50kg,जैविक खाद,3101,77,638.38,49155.26
+inv_0045.pdf,4,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,31,116.67,3616.77
+inv_0045.pdf,5,Sprayer pump 16L,स्प्रेयर पंप,8424,138,1862.69,257051.22
+inv_0045.pdf,6,Drip irrigation kit,ड्रिप सिंचाई किट,8424,27,5749.99,155249.73
+inv_0046.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,6,106.19,637.14
+inv_0046.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,55,390.05,21452.75
+inv_0046.pdf,3,Organic manure 50kg,जैविक खाद,3101,149,696.80,103823.20
+inv_0046.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,86,1257.70,108162.20
+inv_0047.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,140,393.20,55048.00
+inv_0047.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,27,2036.98,54998.46
+inv_0047.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,56,5515.59,308873.04
+inv_0047.pdf,4,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,20,332.08,6641.60
+inv_0047.pdf,5,Organic manure 50kg,जैविक खाद,3101,7,643.25,4502.75
+inv_0048.pdf,1,Organic manure 50kg,जैविक खाद,3101,34,770.13,26184.42
+inv_0048.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,34,5658.96,192404.64
+inv_0049.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,114,1340.22,152785.08
+inv_0049.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,11,5829.84,64128.24
+inv_0049.pdf,3,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,120,103.42,12410.40
+inv_0050.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,73,500.25,36518.25
+inv_0050.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,103,422.97,43565.91
+inv_0050.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,79,2347.79,185475.41
+inv_0050.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,12,512.11,6145.32
+inv_0050.pdf,5,Organic manure 50kg,जैविक खाद,3101,118,650.57,76767.26
+inv_0051.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,137,429.56,58849.72
+inv_0051.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,105,2197.51,230738.55
+inv_0051.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,64,491.19,31436.16
+inv_0052.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,69,5719.94,394675.86
+inv_0052.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,120,416.90,50028.00
+inv_0052.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,70,449.65,31475.50
+inv_0052.pdf,4,Organic manure 50kg,जैविक खाद,3101,99,670.62,66391.38
+inv_0052.pdf,5,Glazed pottery vase,पॉटरी फूलदान,6913,43,560.74,24111.82
+inv_0052.pdf,6,Sprayer pump 16L,स्प्रेयर पंप,8424,29,2106.07,61076.03
+inv_0053.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,23,108.09,2486.07
+inv_0053.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,49,2448.15,119959.35
+inv_0053.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,31,486.85,15092.35
+inv_0053.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,145,428.69,62160.05
+inv_0053.pdf,5,Organic manure 50kg,जैविक खाद,3101,126,631.61,79582.86
+inv_0054.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,67,111.44,7466.48
+inv_0054.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,19,401.72,7632.68
+inv_0055.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,142,125.50,17821.00
+inv_0055.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,51,430.76,21968.76
+inv_0055.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,131,6679.26,874983.06
+inv_0055.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,19,1425.17,27078.23
+inv_0056.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,17,390.79,6643.43
+inv_0056.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,130,122.39,15910.70
+inv_0056.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,16,430.12,6881.92
+inv_0056.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,85,1988.50,169022.50
+inv_0056.pdf,5,Glazed pottery vase,पॉटरी फूलदान,6913,20,586.98,11739.60
+inv_0056.pdf,6,Drip irrigation kit,ड्रिप सिंचाई किट,8424,46,5726.96,263440.16
+inv_0057.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,70,435.59,30491.30
+inv_0057.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,112,471.29,52784.48
+inv_0057.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,134,2345.95,314357.30
+inv_0058.pdf,1,Organic manure 50kg,जैविक खाद,3101,71,711.41,50510.11
+inv_0058.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,114,444.25,50644.50
+inv_0058.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,143,387.22,55372.46
+inv_0058.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,104,1443.35,150108.40
+inv_0059.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,72,1461.69,105241.68
+inv_0059.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,103,506.96,52216.88
+inv_0060.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,118,119.45,14095.10
+inv_0060.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,89,1304.03,116058.67
+inv_0060.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,87,447.76,38955.12
+inv_0060.pdf,4,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,3,413.65,1240.95
+inv_0060.pdf,5,Organic manure 50kg,जैविक खाद,3101,93,820.40,76297.20
+inv_0060.pdf,6,Drip irrigation kit,ड्रिप सिंचाई किट,8424,75,6514.65,488598.75
+inv_0061.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,146,5474.07,799214.22
+inv_0061.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,44,423.52,18634.88
+inv_0061.pdf,3,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,14,107.54,1505.56
+inv_0062.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,82,598.27,49058.14
+inv_0062.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,31,435.76,13508.56
+inv_0062.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,54,6247.99,337391.46
+inv_0062.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,132,1360.55,179592.60
+inv_0063.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,53,129.68,6873.04
+inv_0063.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,77,6868.07,528841.39
+inv_0063.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,51,513.56,26191.56
+inv_0063.pdf,4,Sprayer pump 16L,स्प्रेयर पंप,8424,24,2395.83,57499.92
+inv_0063.pdf,5,Hybrid mustard seed 1kg,सरसों बीज,1207,132,515.27,68015.64
+inv_0063.pdf,6,Organic manure 50kg,जैविक खाद,3101,53,810.50,42956.50
+inv_0064.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,92,6997.66,643784.72
+inv_0064.pdf,2,Organic manure 50kg,जैविक खाद,3101,16,650.27,10404.32
+inv_0064.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,20,1858.77,37175.40
+inv_0064.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,93,1233.53,114718.29
+inv_0064.pdf,5,Glazed pottery vase,पॉटरी फूलदान,6913,102,516.34,52666.68
+inv_0065.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,88,5792.37,509728.56
+inv_0065.pdf,2,Organic manure 50kg,जैविक खाद,3101,9,724.20,6517.80
+inv_0065.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,134,414.62,55559.08
+inv_0066.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,93,559.56,52039.08
+inv_0066.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,49,2302.10,112802.90
+inv_0066.pdf,3,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,43,121.42,5221.06
+inv_0066.pdf,4,Drip irrigation kit,ड्रिप सिंचाई किट,8424,139,5475.15,761045.85
+inv_0067.pdf,1,Organic manure 50kg,जैविक खाद,3101,38,685.78,26059.64
+inv_0067.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,149,128.85,19198.65
+inv_0067.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,48,501.03,24049.44
+inv_0067.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,122,1307.97,159572.34
+inv_0067.pdf,5,Sprayer pump 16L,स्प्रेयर पंप,8424,61,2120.42,129345.62
+inv_0067.pdf,6,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,121,349.45,42283.45
+inv_0068.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,83,5594.03,464304.49
+inv_0068.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,20,1336.99,26739.80
+inv_0068.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,87,383.18,33336.66
+inv_0069.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,31,1336.43,41429.33
+inv_0069.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,97,429.03,41615.91
+inv_0069.pdf,3,Organic manure 50kg,जैविक खाद,3101,99,677.75,67097.25
+inv_0069.pdf,4,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,69,133.12,9185.28
+inv_0070.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,26,436.45,11347.70
+inv_0070.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,73,6236.00,455228.00
+inv_0070.pdf,3,Tarpaulin 12x15 ft,तिरपाल,6306,49,1263.20,61896.80
+inv_0070.pdf,4,Organic manure 50kg,जैविक खाद,3101,49,711.05,34841.45
+inv_0070.pdf,5,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,60,115.24,6914.40
+inv_0071.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,74,1281.54,94833.96
+inv_0071.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,52,2463.49,128101.48
+inv_0072.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,100,372.25,37225.00
+inv_0072.pdf,2,Hybrid mustard seed 1kg,सरसों बीज,1207,48,452.10,21700.80
+inv_0072.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,119,492.73,58634.87
+inv_0073.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,35,1298.82,45458.70
+inv_0073.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,3,5396.83,16190.49
+inv_0073.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,115,1901.05,218620.75
+inv_0073.pdf,4,Organic manure 50kg,जैविक खाद,3101,142,679.12,96435.04
+inv_0073.pdf,5,Glazed pottery vase,पॉटरी फूलदान,6913,141,463.88,65407.08
+inv_0074.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,23,410.95,9451.85
+inv_0074.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,124,5944.59,737129.16
+inv_0074.pdf,3,Organic manure 50kg,जैविक खाद,3101,65,819.03,53236.95
+inv_0074.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,148,1375.01,203501.48
+inv_0074.pdf,5,Hybrid mustard seed 1kg,सरसों बीज,1207,28,445.79,12482.12
+inv_0074.pdf,6,Glazed pottery vase,पॉटरी फूलदान,6913,35,615.14,21529.90
+inv_0075.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,84,1881.92,158081.28
+inv_0075.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,148,530.02,78442.96
+inv_0076.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,73,457.03,33363.19
+inv_0076.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,116,113.27,13139.32
+inv_0076.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,10,464.35,4643.50
+inv_0077.pdf,1,Tarpaulin 12x15 ft,तिरपाल,6306,110,1239.16,136307.60
+inv_0077.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,137,409.22,56063.14
+inv_0077.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,45,464.90,20920.50
+inv_0077.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,69,439.50,30325.50
+inv_0077.pdf,5,Organic manure 50kg,जैविक खाद,3101,64,655.53,41953.92
+inv_0078.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,85,7158.92,608508.20
+inv_0078.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,6,2145.68,12874.08
+inv_0078.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,13,473.50,6155.50
+inv_0079.pdf,1,Organic manure 50kg,जैविक खाद,3101,36,727.99,26207.64
+inv_0079.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,28,101.62,2845.36
+inv_0079.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,13,1936.90,25179.70
+inv_0080.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,14,473.59,6630.26
+inv_0080.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,87,517.55,45026.85
+inv_0081.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,14,543.46,7608.44
+inv_0081.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,49,2004.48,98219.52
+inv_0081.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,8,6471.60,51772.80
+inv_0081.pdf,4,Organic manure 50kg,जैविक खाद,3101,57,773.44,44086.08
+inv_0082.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,17,469.15,7975.55
+inv_0082.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,150,1497.66,224649.00
+inv_0082.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,81,343.85,27851.85
+inv_0083.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,25,329.51,8237.75
+inv_0083.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,114,1306.92,148988.88
+inv_0084.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,23,6785.74,156072.02
+inv_0084.pdf,2,Sprayer pump 16L,स्प्रेयर पंप,8424,24,1953.93,46894.32
+inv_0084.pdf,3,Hybrid mustard seed 1kg,सरसों बीज,1207,8,391.69,3133.52
+inv_0084.pdf,4,Glazed pottery vase,पॉटरी फूलदान,6913,40,528.22,21128.80
+inv_0085.pdf,1,Organic manure 50kg,जैविक खाद,3101,128,788.71,100954.88
+inv_0085.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,33,572.78,18901.74
+inv_0085.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,82,421.98,34602.36
+inv_0085.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,83,500.85,41570.55
+inv_0086.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,20,464.70,9294.00
+inv_0086.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,70,7145.29,500170.30
+inv_0086.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,10,2131.18,21311.80
+inv_0086.pdf,4,Organic manure 50kg,जैविक खाद,3101,26,647.78,16842.28
+inv_0086.pdf,5,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,142,123.24,17500.08
+inv_0086.pdf,6,Hybrid mustard seed 1kg,सरसों बीज,1207,136,490.39,66693.04
+inv_0087.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,97,129.24,12536.28
+inv_0087.pdf,2,Organic manure 50kg,जैविक खाद,3101,2,684.92,1369.84
+inv_0088.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,65,472.10,30686.50
+inv_0088.pdf,2,Organic manure 50kg,जैविक खाद,3101,10,811.82,8118.20
+inv_0088.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,41,351.69,14419.29
+inv_0088.pdf,4,Glazed pottery vase,पॉटरी फूलदान,6913,39,577.28,22513.92
+inv_0089.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,47,410.40,19288.80
+inv_0089.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,97,559.98,54318.06
+inv_0089.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,55,1894.32,104187.60
+inv_0089.pdf,4,Drip irrigation kit,ड्रिप सिंचाई किट,8424,88,5500.99,484087.12
+inv_0089.pdf,5,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,18,116.01,2088.18
+inv_0089.pdf,6,Tarpaulin 12x15 ft,तिरपाल,6306,3,1470.56,4411.68
+inv_0090.pdf,1,Hybrid mustard seed 1kg,सरसों बीज,1207,37,409.30,15144.10
+inv_0090.pdf,2,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,143,114.04,16307.72
+inv_0090.pdf,3,Sprayer pump 16L,स्प्रेयर पंप,8424,106,2261.77,239747.62
+inv_0090.pdf,4,Organic manure 50kg,जैविक खाद,3101,47,683.55,32126.85
+inv_0090.pdf,5,Drip irrigation kit,ड्रिप सिंचाई किट,8424,147,6024.96,885669.12
+inv_0090.pdf,6,Tarpaulin 12x15 ft,तिरपाल,6306,98,1552.48,152143.04
+inv_0091.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,136,1905.99,259214.64
+inv_0091.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,130,1401.05,182136.50
+inv_0091.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,22,5570.08,122541.76
+inv_0091.pdf,4,Glazed pottery vase,पॉटरी फूलदान,6913,110,566.17,62278.70
+inv_0091.pdf,5,Organic manure 50kg,जैविक खाद,3101,20,745.20,14904.00
+inv_0092.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,102,116.34,11866.68
+inv_0092.pdf,2,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,131,416.27,54531.37
+inv_0092.pdf,3,Organic manure 50kg,जैविक खाद,3101,28,724.80,20294.40
+inv_0092.pdf,4,Tarpaulin 12x15 ft,तिरपाल,6306,71,1322.02,93863.42
+inv_0092.pdf,5,Hybrid mustard seed 1kg,सरसों बीज,1207,25,428.42,10710.50
+inv_0092.pdf,6,Glazed pottery vase,पॉटरी फूलदान,6913,59,610.32,36008.88
+inv_0093.pdf,1,Glazed pottery vase,पॉटरी फूलदान,6913,81,476.48,38594.88
+inv_0093.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,87,1370.80,119259.60
+inv_0094.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,126,2205.36,277875.36
+inv_0094.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,24,1189.83,28555.92
+inv_0094.pdf,3,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,92,110.23,10141.16
+inv_0094.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,84,473.96,39812.64
+inv_0094.pdf,5,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,142,420.50,59711.00
+inv_0095.pdf,1,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,132,374.72,49463.04
+inv_0095.pdf,2,Drip irrigation kit,ड्रिप सिंचाई किट,8424,22,7154.51,157399.22
+inv_0095.pdf,3,Tarpaulin 12x15 ft,तिरपाल,6306,47,1286.18,60450.46
+inv_0095.pdf,4,Hybrid mustard seed 1kg,सरसों बीज,1207,17,441.25,7501.25
+inv_0095.pdf,5,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,120,109.87,13184.40
+inv_0096.pdf,1,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,68,104.92,7134.56
+inv_0096.pdf,2,Organic manure 50kg,जैविक खाद,3101,123,620.00,76260.00
+inv_0096.pdf,3,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,126,426.15,53694.90
+inv_0096.pdf,4,Glazed pottery vase,पॉटरी फूलदान,6913,84,503.52,42295.68
+inv_0096.pdf,5,Tarpaulin 12x15 ft,तिरपाल,6306,137,1209.23,165664.51
+inv_0097.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,141,2050.40,289106.40
+inv_0097.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,54,1278.37,69031.98
+inv_0098.pdf,1,Sprayer pump 16L,स्प्रेयर पंप,8424,44,2279.74,100308.56
+inv_0098.pdf,2,Organic manure 50kg,जैविक खाद,3101,41,692.95,28410.95
+inv_0098.pdf,3,Drip irrigation kit,ड्रिप सिंचाई किट,8424,126,6483.96,816978.96
+inv_0098.pdf,4,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,135,337.08,45505.80
+inv_0099.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,45,5326.73,239702.85
+inv_0099.pdf,2,Tarpaulin 12x15 ft,तिरपाल,6306,78,1440.37,112348.86
+inv_0099.pdf,3,Glazed pottery vase,पॉटरी फूलदान,6913,28,481.85,13491.80
+inv_0099.pdf,4,Ceramic insulator 11kV,सिरेमिक इंसुलेटर,8546,70,351.81,24626.70
+inv_0100.pdf,1,Drip irrigation kit,ड्रिप सिंचाई किट,8424,130,5849.30,760409.00
+inv_0100.pdf,2,Glazed pottery vase,पॉटरी फूलदान,6913,142,467.68,66410.56
+inv_0100.pdf,3,HDPE pipe 63mm (m),एचडीपीई पाइप,3917,55,100.95,5552.25

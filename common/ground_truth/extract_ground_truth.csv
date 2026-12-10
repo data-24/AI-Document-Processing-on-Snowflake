@@ -1,0 +1,14 @@
+file_name,field,expected,note
+long_contract_300p.pdf,contract_number,MSA-2026-48213,page 1
+long_contract_300p.pdf,penalty_per_day,"INR 12,500",page 150
+long_contract_300p.pdf,governing_law,"Courts of Lucknow, Uttar Pradesh",page 290
+purchase_order_multi_table.pdf,po_number,PO-2026-7741,
+purchase_order_multi_table.pdf,ordered_rows,4,Table A data rows
+purchase_order_multi_table.pdf,delivered_rows,3,Table B data rows
+purchase_order_multi_table.pdf,ordered_item,Drip irrigation kit|40,Table A item|qty
+purchase_order_multi_table.pdf,ordered_item,Sprayer pump 16L|25,Table A item|qty
+purchase_order_multi_table.pdf,ordered_item,HDPE pipe 63mm (m)|600,Table A item|qty
+purchase_order_multi_table.pdf,ordered_item,Tarpaulin 12x15 ft|30,Table A item|qty
+purchase_order_multi_table.pdf,delivered_item,Drip irrigation kit|38,Table B item|qty
+purchase_order_multi_table.pdf,delivered_item,Sprayer pump 16L|25,Table B item|qty
+purchase_order_multi_table.pdf,delivered_item,HDPE pipe 63mm (m)|450,Table B item|qty

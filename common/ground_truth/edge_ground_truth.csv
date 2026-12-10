@@ -1,0 +1,81 @@
+file_name,check_id,check_type,expected,note
+policy_document.docx,docx_sentinel_1,contains,DOCX-6EAMK,
+policy_document.docx,docx_sentinel_2,contains,DOCX-KFE7Y,
+policy_document.docx,docx_table_cell,contains,"Sugarcane 3,960",table row survives
+policy_document.docx,docx_image_count,image_count,1,extract_images on Word
+policy_document.docx,docx_chart_value,contains,82,AGENTIC should read chart value
+product_deck.pptx,pptx_sentinel_1,contains,PPTX-D3UCA,
+product_deck.pptx,pptx_sentinel_2,contains,PPTX-DJKX4,
+product_deck.pptx,pptx_sentinel_3,contains,PPTX-AYJ96,
+product_deck.pptx,pptx_table_cell,contains,"Bulandshahr 1,204",
+product_deck.pptx,pptx_billed,billed_pages,3,one page per slide
+product_deck.pptx,pptx_image_count,image_count,1,docs list PDF/Word for image extraction; PPTX is a probe
+web_article.html,html_sentinel_1,contains,HTML-9YUKV,
+web_article.html,html_sentinel_2,contains,HTML-3MAH9,
+web_article.html,html_billed,billed_pages,2,"5247 raw chars incl. markup / 3000, rounded up; tests whether markup counts"
+meeting_notes.txt,txt_sentinel,contains,TXT-UPMFJ,
+meeting_notes.txt,txt_billed,billed_pages,3,"7608 chars / 3000, rounded up"
+receipt_photo.png,receipt_photo.png_total,contains,388.50,
+receipt_photo.png,receipt_photo.png_billed,billed_pages,1,
+receipt_scan.tiff,receipt_scan.tiff_total,contains,388.50,
+receipt_scan.tiff,receipt_scan.tiff_billed,billed_pages,1,
+multipage_scan.tiff,tiff_frame_1,contains,TIF-PEDTE,"are frames 2-3 read, or only frame 1?"
+multipage_scan.tiff,tiff_frame_2,contains,TIF-RR4MC,"are frames 2-3 read, or only frame 1?"
+multipage_scan.tiff,tiff_frame_3,contains,TIF-VYETD,"are frames 2-3 read, or only frame 1?"
+multipage_scan.tiff,tiff_billed,billed_pages,1,docs: each image file = 1 page; does a 3-frame TIFF bill 1 or 3?
+handwritten_claim_form.png,hw_name,contains,Ramesh Chand Sharma,handwritten value: Farmer name
+handwritten_claim_form.png,hw_village,contains,Jahangirabad,handwritten value: Village
+handwritten_claim_form.png,hw_khasra,contains,412/7,handwritten value: Khasra number
+handwritten_claim_form.png,hw_area,contains,3.5,handwritten value: Area affected (acres)
+handwritten_claim_form.png,hw_crop,contains,Mustard,handwritten value: Crop
+handwritten_claim_form.png,hw_date,contains,02/11/2026,handwritten value: Date of loss
+handwritten_claim_form.png,hw_mobile,contains,9811 204 337,handwritten value: Mobile
+handwritten_claim_form.png,hw_cause_hindi,contains,ओलावृष्टि से फसल नष्ट,handwritten value: कारण / Cause
+sixty_images.pdf,img60_count,image_count,50,60 embedded; documented max is 50 per document
+tiny_images.pdf,tiny_count,image_count,2,images under 4x4 px should be skipped
+rotated_pages.pdf,rot_0,contains,ROTUP-RNKKA,page scanned at 0 degrees
+rotated_pages.pdf,rot_90,contains,ROTRT-7JTPM,page scanned at 90 degrees
+rotated_pages.pdf,rot_180,contains,ROTDN-DMR6X,page scanned at 180 degrees
+rotated_pages.pdf,rot_270,contains,ROTLT-T7YPA,page scanned at 270 degrees
+font_sizes_digital.pdf,fs_04,contains,FSD-EMH3M,4 pt; docs recommend >= 8 pt
+font_sizes_digital.pdf,fs_05,contains,FSE-CE4UR,5 pt; docs recommend >= 8 pt
+font_sizes_digital.pdf,fs_06,contains,FSF-PU4XE,6 pt; docs recommend >= 8 pt
+font_sizes_digital.pdf,fs_07,contains,FSH-T3JMC,7 pt; docs recommend >= 8 pt
+font_sizes_digital.pdf,fs_08,contains,FSK-9UAXY,8 pt; docs recommend >= 8 pt
+font_sizes_digital.pdf,fs_10,contains,FSM-77JRU,10 pt; docs recommend >= 8 pt
+font_sizes_digital.pdf,fs_12,contains,FSN-D7P4P,12 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_04,contains,FSD-7ENXN,4 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_05,contains,FSE-7UPT9,5 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_06,contains,FSF-NYFJU,6 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_07,contains,FSH-7T7H4,7 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_08,contains,FSK-3NTYA,8 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_10,contains,FSM-NNJU3,10 pt; docs recommend >= 8 pt
+font_sizes_scanned.pdf,fs_12,contains,FSN-46PVV,12 pt; docs recommend >= 8 pt
+decorative_fonts_digital.pdf,deco_control,contains,Policy number 67954,control
+decorative_fonts_digital.pdf,deco_script,contains,Policy number 98555,script
+decorative_fonts_digital.pdf,deco_blackletter,contains,Policy number 38010,blackletter
+decorative_fonts_digital.pdf,deco_handwriting,contains,Policy number 77000,handwriting font
+decorative_fonts_scanned.pdf,deco_control,contains,Policy number 72021,control
+decorative_fonts_scanned.pdf,deco_script,contains,Policy number 32241,script
+decorative_fonts_scanned.pdf,deco_blackletter,contains,Policy number 96356,blackletter
+decorative_fonts_scanned.pdf,deco_handwriting,contains,Policy number 21114,handwriting font
+lang_en.pdf,lang_en_cer,cer,Claims must be filed within seventy two hours of the loss event. The surveyor visits the field within five working days. Payment is made directly to the registered bank account.,documented language
+lang_hi.pdf,lang_hi_cer,cer,नुकसान की घटना के बहत्तर घंटे के भीतर दावा दर्ज करना होगा। सर्वेक्षक पाँच कार्य दिवसों के भीतर खेत का दौरा करता है। भुगतान सीधे पंजीकृत बैंक खाते में किया जाता है।,documented language
+lang_zh.pdf,lang_zh_cer,cer,损失事件发生后七十二小时内必须提交索赔。 查勘员在五个工作日内到田间查看。 赔款直接支付到登记的银行账户。,documented language
+lang_ru.pdf,lang_ru_cer,cer,Заявление необходимо подать в течение семидесяти двух часов после события. Оценщик посещает поле в течение пяти рабочих дней. Выплата производится на зарегистрированный банковский счёт.,documented language
+lang_uk.pdf,lang_uk_cer,cer,Заяву потрібно подати протягом сімдесяти двох годин після події. Оцінювач відвідує поле протягом п'яти робочих днів. Виплата здійснюється на зареєстрований банківський рахунок.,documented language
+lang_tr.pdf,lang_tr_cer,cer,Hasar olayından sonraki yetmiş iki saat içinde başvuru yapılmalıdır. Eksper beş iş günü içinde tarlayı ziyaret eder. Ödeme doğrudan kayıtlı banka hesabına yapılır.,documented language
+lang_ro.pdf,lang_ro_cer,cer,Cererea trebuie depusă în termen de șaptezeci și două de ore de la eveniment. Evaluatorul vizitează terenul în cinci zile lucrătoare. Plata se face direct în contul bancar înregistrat.,documented language
+lang_bn.pdf,lang_bn_cer,cer,ক্ষতির ঘটনার বাহাত্তর ঘণ্টার মধ্যে দাবি জমা দিতে হবে। জরিপকারী পাঁচ কার্যদিবসের মধ্যে মাঠ পরিদর্শন করেন।,NOT on documented list (control)
+lang_ar.pdf,lang_ar_cer,cer,يجب تقديم المطالبة خلال اثنتين وسبعين ساعة من وقوع الحادث. يزور المساح الحقل خلال خمسة أيام عمل.,NOT on documented list (control)
+multipage_table.pdf,table_row_1,contains,CS-100037 Meerut,row 1
+multipage_table.pdf,table_row_75,contains,CS-102775 Hapur,row 75
+multipage_table.pdf,table_row_150,contains,CS-105550 Aligarh,row 150
+multipage_table.pdf,table_rows,row_count,150,data rows recovered across all pages (header repeats excluded)
+pages_2000_at_limit.pdf,first_page,contains,PG0001-4804,
+pages_2000_at_limit.pdf,last_page,contains,PG2000-3932,
+pages_2000_at_limit.pdf,billed,billed_pages,2000,
+pages_2001_over_limit.pdf,first_page,contains,PG0001-1579,
+pages_2001_over_limit.pdf,last_page,contains,PG2001-9511,
+pages_2001_over_limit.pdf,billed,billed_pages,2001,
+oversize_page.pdf,oversize_sentinel,contains,BIG-EEKYT,2600x2600 pt page; documented max 2400x2400

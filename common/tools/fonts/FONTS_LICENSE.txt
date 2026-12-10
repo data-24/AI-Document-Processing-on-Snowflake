@@ -1,0 +1,4 @@
+Bundled fonts are from Google Fonts / GNU FreeFont / DejaVu and are redistributable:
+Caveat, Kalam, Great Vibes, UnifrakturMaguntia, Noto Sans, Poppins: SIL Open Font License 1.1
+FreeSerif: GNU GPL with font exception. DejaVu Sans: Bitstream Vera licence.
+Used only to render synthetic test documents.
